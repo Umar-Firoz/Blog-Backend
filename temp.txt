@@ -1,0 +1,7 @@
+Post Service
+
+createPost()
+getAllPosts()
+getPostById()
+updatePost()
+deletePost()
